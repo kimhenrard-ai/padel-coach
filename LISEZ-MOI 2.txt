@@ -1,0 +1,32 @@
+PADEL COACH — VERSION 1.4
+
+Nouveautés :
+- Nouvelle icône Padel Coach, style sportif bleu et vert fluo.
+- Icônes optimisées pour l’écran d’accueil iPhone (180 px) et pour l’installation PWA (192 et 512 px).
+- Les fonctionnalités et statistiques de la version 1.3 sont conservées.
+
+Installation iPhone :
+1. Héberger le dossier complet sur un site HTTPS.
+2. Ouvrir l’adresse du site dans Safari sur l’iPhone.
+3. Appuyer sur Partager, puis « Sur l’écran d’accueil ».
+4. Ajouter Padel Coach. La nouvelle icône apparaîtra sur l’écran d’accueil.
+
+Mise à jour : si l’application était déjà installée, ouvrir le site dans Safari, actualiser la page, puis supprimer et ajouter à nouveau le raccourci à l’écran d’accueil si iOS conserve l’ancienne icône.
+
+Les données restent conservées localement dans le navigateur, sous réserve de ne pas effacer les données du site.
+
+Version 1.5 : interface de suivi recentrée avec titres plus compacts. Dans Analyse vidéo, après import de la vidéo, une grille identique au suivi en direct permet de sélectionner le joueur et d’enregistrer fautes et actions directement au temps de lecture courant. Les compteurs et statistiques incluent ces observations vidéo.
+
+
+Version 1.6 : les titres « Fautes offensives », « Fautes défensives » et « Autres actions » sont désormais présentés dans des bandeaux centrés au-dessus de leurs icônes, aussi bien dans le suivi du match que dans l’analyse vidéo. Les mentions répétées sous chaque icône de faute ont été retirées pour alléger l’écran.
+
+
+Version 1.7 : correction de la disposition des panneaux d’actions. Les titres « Fautes offensives », « Fautes défensives » et « Autres actions » occupent maintenant toute la largeur et apparaissent au-dessus de leurs icônes. Les panneaux extérieurs ne sont plus organisés en grille, ce qui évite que les titres se retrouvent dans une colonne à droite sur iPhone. Cette correction est appliquée au suivi en direct et à l’analyse vidéo.
+
+
+Version 1.8 :
+- Archivage explicite du match avec le bouton « Terminer et archiver le match ».
+- Les actions du match et les observations vidéo sont enregistrées ensemble dans l'historique.
+- L'historique affiche la date, les joueurs, le nombre d'actions, les fautes et les coups gagnants.
+- Conservation des anciens matchs déjà présents dans le stockage local.
+- Cache de l'application actualisé pour faciliter la mise à jour sur iPhone.
